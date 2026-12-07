@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+.env
+.DS_Store
+data/uploads/*
+data/processed/*
+data/vector_db/*
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/vector_db/.gitkeep
+*.log
+
+
+.pptx-build/
